@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.navbar-brand {
+    color: #5145cd !important;
+    font-size: 27px;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin: 0 8px;
+}
+
+.nav-link:hover {
+    color: #5145cd;
+}
+
+.hero {
+    background: #f2f1ff;
+    padding: 140px 0 80px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+    color: #191847;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 25px 0;
+    color: #666;
+}
+
+.hero-img {
+    max-height: 400px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.btn-primary {
+    background: #5145cd;
+    border-color: #5145cd;
+}
+
+.btn-primary:hover {
+    background: #3930a8;
+    border-color: #3930a8;
+}
+
+.section-title {
+    color: #191847;
+    font-weight: bold;
+}
+
+.course-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.course-card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.course-card h5 {
+    font-weight: bold;
+    color: #191847;
+}
+
+.course-card p {
+    color: #666;
+}
+
+.about-section {
+    background: #f7f7ff;
+}
+
+.highlight {
+    color: #5145cd;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.review-card {
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.review-card h6 {
+    color: #5145cd;
+    margin-top: 20px;
+}
+
+.contact-section {
+    background: #f2f1ff;
+}
+
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.footer {
+    background: #191847;
+    color: white;
+}
+
+.footer h4 {
+    color: #a9a0ff;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero {
+        text-align: center;
+    }
+}
